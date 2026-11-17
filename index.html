@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cute Lamp — Pull to turn on</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <header><span class="eyebrow">A LITTLE LIGHT FOR YOUR DAY</span><h1>Cute Lamp</h1><p>Pull the cord to wake the lamp.</p></header>
+  <section class="scene" aria-label="Interactive cute desk lamp">
+    <div class="stars"><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i></div>
+    <div class="lamp" id="lamp">
+      <div class="shade"><span class="face"><i class="eye left"></i><i class="eye right"></i><i class="cheek c1"></i><i class="cheek c2"></i><i class="smile"></i></span></div>
+      <div class="neck"></div><div class="stem"></div>
+      <div class="joint"></div>
+      <div class="base"></div>
+      <div class="light" aria-hidden="true"></div>
+      <div class="cord" id="cord" role="button" tabindex="0" aria-label="Pull lamp cord to toggle light"><span class="cord-line"></span><span class="pull">●</span></div>
+      <div class="glow-floor"></div>
+    </div>
+    <div class="floor"></div>
+    <div class="hint" id="hint"><span class="hint-icon">↕</span> PULL THE CORD <span class="hint-line"></span></div>
+  </section>
+  <footer><span class="status"><i id="statusDot"></i><b id="statusText">SLEEPING</b></span><span class="tip">Tap or drag the little pull</span><button id="toggle" class="toggle">Turn on</button></footer>
+  <div class="code-note"><span>CSS</span><span>JS</span><p>Soft glow · drop shadow · pointer drag · detent toggle</p></div>
+</main>
+<script src="app.js"></script>
+</body></html>
